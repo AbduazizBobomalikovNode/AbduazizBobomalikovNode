@@ -173,6 +173,7 @@ Robotics and IoT apps, servers, MQTT brokers on Node.js, devices and optimizatio
 ## Latest from the blog
 
 <!-- BLOG-POSTS:START -->
+- [3D portfolio muzey: ishlarimni ichkarida aylanib ko‘ring](https://blog.abdusoft.uz/3d-portfolio-muzey) — 08.12.2026
 <!-- BLOG-POSTS:END -->
 
 ---
