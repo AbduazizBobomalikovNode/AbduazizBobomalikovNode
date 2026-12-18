@@ -173,7 +173,11 @@ Robotics and IoT apps, servers, MQTT brokers on Node.js, devices and optimizatio
 ## Latest from the blog
 
 <!-- BLOG-POSTS:START -->
-- [3D portfolio muzey: ishlarimni ichkarida aylanib ko‘ring](https://blog.abdusoft.uz/3d-portfolio-muzey) — 08.12.2026
+- [Men haqimda: Abduaziz Bobomalikov, Full-Stack va mobil dasturchi](https://blog.abdusoft.uz/abduaziz-bobomalikov-rezyume) — 18.12.2026
+- [Smart Call: jadvalni brauzerda yozasiz, qo‘ng‘iroqni ESP32 chaladi](https://blog.abdusoft.uz/smart-call-iot-qongiroq-tizimi) — 17.12.2026
+- [tg-ai-analyzer: Telegram chatlaridan savolga javob topadigan agent](https://blog.abdusoft.uz/telegram-chat-ai-agent) — 17.12.2026
+- [TibSim: tibbiyot texnikasi fani uchun brauzerdagi virtual laboratoriya](https://blog.abdusoft.uz/tibsim-virtual-laboratoriya-tibbiyot-texnikasi) — 17.12.2026
+- [Bu blogni o‘zim qurdim: Next.js, Hono, MCP va Android ilova](https://blog.abdusoft.uz/abdusoft-blog-shaxsiy-platforma) — 17.12.2026
 <!-- BLOG-POSTS:END -->
 
 ---
